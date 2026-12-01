@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 import Navbar from "@/components/Nav";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/Whatsapp";
+import Visitors from "@/components/visitors";
 
 
 export default function MainLayout({ children }: LayoutProps<"/">) {
@@ -18,6 +19,7 @@ export default function MainLayout({ children }: LayoutProps<"/">) {
           <Navbar />
           {children}
           <WhatsAppButton/>
+          <Visitors count={11255} /> 
           <Footer/>
       </body>
     </html>
